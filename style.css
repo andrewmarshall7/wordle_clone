@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+}
+header.page-title{
+    text-align: center;
+    font-family: sans-serif;
+    border-bottom: 3px solid black;
+}
+.guessing-grid{
+    display: grid;
+    grid-template-rows: repeat(6, 1fr);
+    gap: 10px;
+    width:300px;
+    justify-content: center;
+    margin:50px auto;
+}
+.guess{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+.guess input{
+    width: 50px;
+    height: 50px;
+    font-size: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+    border-color: solid lightgray;
+    border-radius: 5px;
+    border-width: 3px;
+}
+
+.broadcast-box{
+    background-color: none;
+    width: 400px;
+    height: 100px;
+    padding-top: 5px;
+    text-align: center;
+    margin-right: auto;
+    margin-left: auto;
+    border-radius: 40px;
+}

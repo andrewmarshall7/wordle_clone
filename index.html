@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Wordle Clone</title>
+</head>
+<body>
+    <header class="page-title">
+        <h1 class="page-name">Wordle Clone</h1>
+    </header>
+    <div class="guessing-grid">
+        <form class="guess first-guess">
+            <input type="text" class="input char-0" id="0" maxlength="1">
+            <input type="text" class="input char-1" id="1" maxlength="1">
+            <input type="text" class="input char-2" id="2" maxlength="1">
+            <input type="text" class="input char-3" id="3" maxlength="1">
+            <input type="text" class="input char-4" id="4" maxlength="1">
+        </form>
+        <form class="guess second-guess">
+            <input type="text" class="input char-0" id="5" maxlength="1">
+            <input type="text" class="input char-1" id="6" maxlength="1">
+            <input type="text" class="input char-2" id="7" maxlength="1">
+            <input type="text" class="input char-3" id="8" maxlength="1">
+            <input type="text" class="input char-4" id="9" maxlength="1">
+        </form>
+        <form class="guess third-guess">
+            <input type="text" class="input char-0" id="10" maxlength="1">
+            <input type="text" class="input char-1" id="11" maxlength="1">
+            <input type="text" class="input char-2" id="12" maxlength="1">
+            <input type="text" class="input char-3" id="13" maxlength="1">
+            <input type="text" class="input char-4" id="14" maxlength="1">
+        </form>
+        <form class="guess fourth-guess">
+            <input type="text" class="input char-0" id="15" maxlength="1">
+            <input type="text" class="input char-1" id="16" maxlength="1">
+            <input type="text" class="input char-2" id="17" maxlength="1">
+            <input type="text" class="input char-3" id="18" maxlength="1">
+            <input type="text" class="input char-4" id="19" maxlength="1">
+        </form>
+        <form class="guess fifth-guess">
+            <input type="text" class="input char-0" id="20" maxlength="1">
+            <input type="text" class="input char-1" id="21" maxlength="1">
+            <input type="text" class="input char-2" id="22" maxlength="1">
+            <input type="text" class="input char-3" id="23" maxlength="1">
+            <input type="text" class="input char-4" id="24" maxlength="1">
+        </form>
+        <form class="guess sixth-guess">
+            <input type="text" class="input char-0" id="25" maxlength="1">
+            <input type="text" class="input char-1" id="26" maxlength="1">
+            <input type="text" class="input char-2" id="27" maxlength="1">
+            <input type="text" class="input char-3" id="28" maxlength="1">
+            <input type="text" class="input char-4" id="29" maxlength="1">
+        </form>
+    </div>
+    <div class="broadcast-box">
+    </div>
+
+    <script src="scrip1.js"></script>
+</body>
+</html>
+
+<!-- https://words.dev-apis.com/word-of-the-day to get the word of the day
+  https://words.dev-apis.com/validate-word validate word-->
