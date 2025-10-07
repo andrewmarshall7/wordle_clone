@@ -55,10 +55,9 @@ for (let x = 0; x < guessIndex.length; x++) {
     input.addEventListener("input", async () => {
       const filled = Array.from(inputs).every((inp) => inp.value.length === 1);
       if (filled) {
+        console.log("whole filled"); ////////////////////////////////
         let fullGuess = getGuessFromInputs(inputs);
         let lowerFullGuess = fullGuess.toLowerCase();
-
-        console.log("User guess:", lowerFullGuess);
 
         let verified = await verifyGuess(lowerFullGuess);
 
@@ -79,28 +78,28 @@ for (let x = 0; x < guessIndex.length; x++) {
             broadcastBox.textContent = "wrong!!";
             for (let i = 0; i < 5; i++) {
               let inWord = wordOfDay.includes(lowerFullGuess[i]);
-              console.log(inWord);
               if (inWord) {
                 let characterCorrect = i + 5 * x;
-                console.log("char corr", characterCorrect - 5 * x);
                 let correctIndex = document.getElementById(characterCorrect);
                 let indexInWOTD = wordOfDay.indexOf(lowerFullGuess[i]);
-                console.log("indexwordofday", indexInWOTD);
                 if (indexInWOTD == characterCorrect - 5 * x) {
                   wordOfDay =
                     wordOfDay.substring(0, indexInWOTD) +
                     " " +
                     wordOfDay.substring(indexInWOTD + 1);
-                  console.log(wordOfDay);
                   correctIndex.style.backgroundColor = "green";
                 } else {
                   correctIndex.style.backgroundColor = "yellow";
                 }
-                //make sure duplicates are not highlighted
               }
             }
           }
         } else {
+          for (let i = 0; i < 5; i++) {
+            let characterCorrect = i + 5 * x;
+            let correctIndex = document.getElementById(characterCorrect);
+            correctIndex.style.backgroundColor = "red";
+          }
           broadcastBox.style.backgroundColor = "red";
           broadcastBox.textContent = "Invalid Word!!";
         }
